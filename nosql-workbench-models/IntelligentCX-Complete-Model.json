@@ -1,0 +1,659 @@
+{
+  "ModelName": "IntelligentCX-Complete-Model",
+  "ModelMetadata": {
+    "Author": "Intelligent CX System",
+    "DateCreated": "Nov 05, 2025, 08:00 PM",
+    "DateLastModified": "Nov 05, 2025, 08:00 PM",
+    "Description": "Complete data model for Intelligent Customer Experience system with DynamoDB, OpenSearch, and Bedrock integration",
+    "AWSService": "Amazon DynamoDB",
+    "Version": "3.0"
+  },
+  "DataModel": [
+    {
+      "TableName": "GenAIProductCatalog",
+      "KeyAttributes": {
+        "PartitionKey": {
+          "AttributeName": "PK",
+          "AttributeType": "S"
+        }
+      },
+      "NonKeyAttributes": [
+        {
+          "AttributeName": "name",
+          "AttributeType": "S"
+        },
+        {
+          "AttributeName": "brand",
+          "AttributeType": "S"
+        },
+        {
+          "AttributeName": "description",
+          "AttributeType": "S"
+        },
+        {
+          "AttributeName": "category",
+          "AttributeType": "S"
+        },
+        {
+          "AttributeName": "subcategory",
+          "AttributeType": "S"
+        },
+        {
+          "AttributeName": "price",
+          "AttributeType": "N"
+        },
+        {
+          "AttributeName": "tags",
+          "AttributeType": "L"
+        },
+        {
+          "AttributeName": "specifications",
+          "AttributeType": "M"
+        },
+        {
+          "AttributeName": "availability",
+          "AttributeType": "S"
+        },
+        {
+          "AttributeName": "reviews",
+          "AttributeType": "M"
+        },
+        {
+          "AttributeName": "created_at",
+          "AttributeType": "S"
+        }
+      ],
+      "GlobalSecondaryIndexes": [],
+      "TableData": [
+        {
+          "PK": {
+            "S": "PRODUCT#01K98BKSTMFDHD739M2Z0AGQP8"
+          },
+          "name": {
+            "S": "Xiaomi Mi Box S"
+          },
+          "brand": {
+            "S": "Mi (Xiaomi)"
+          },
+          "description": {
+            "S": "Stream your favorite content in stunning 1080p resolution with this compact streaming media player from Xiaomi. With Google Assistant built-in, you can control it with just your voice and access a wide range of entertainment services."
+          },
+          "category": {
+            "S": "Electronics"
+          },
+          "subcategory": {
+            "S": "Streaming Devices"
+          },
+          "price": {
+            "N": "49.99"
+          },
+          "tags": {
+            "L": [
+              {
+                "S": "4K streaming"
+              },
+              {
+                "S": "Google Assistant"
+              },
+              {
+                "S": "compact design"
+              }
+            ]
+          },
+          "specifications": {
+            "M": {
+              "connectivity": {
+                "S": "Wi-Fi, Bluetooth"
+              },
+              "resolution": {
+                "S": "1080p"
+              }
+            }
+          },
+          "availability": {
+            "S": "in_stock"
+          },
+          "reviews": {
+            "M": {
+              "average_rating": {
+                "N": "4.5"
+              },
+              "total_reviews": {
+                "N": "210"
+              },
+              "recent_review": {
+                "S": "I've been using the Mi Box S for a week now and it's been a game-changer for my living room entertainment setup."
+              }
+            }
+          },
+          "created_at": {
+            "S": "2025-11-05T19:09:49.853947Z"
+          }
+        },
+        {
+          "PK": {
+            "S": "PRODUCT#01K98BKSTJ2YQYR91RKDWKV7YF"
+          },
+          "name": {
+            "S": "Solar Powered Garden Light"
+          },
+          "brand": {
+            "S": "BrightStar Lighting"
+          },
+          "description": {
+            "S": "Illuminate your garden with our energy-efficient solar-powered lights, perfect for pathways, patios, or lawns."
+          },
+          "category": {
+            "S": "Garden & Outdoor"
+          },
+          "subcategory": {
+            "S": "Outdoor Lighting"
+          },
+          "price": {
+            "N": "69.99"
+          },
+          "tags": {
+            "L": [
+              {
+                "S": "solar powered"
+              },
+              {
+                "S": "garden lighting"
+              },
+              {
+                "S": "outdoor illumination"
+              }
+            ]
+          },
+          "specifications": {
+            "M": {
+              "lumens": {
+                "N": "2000"
+              },
+              "color_temp": {
+                "S": "2700K-5000K"
+              }
+            }
+          },
+          "availability": {
+            "S": "in_stock"
+          },
+          "reviews": {
+            "M": {
+              "average_rating": {
+                "N": "4.5"
+              },
+              "total_reviews": {
+                "N": "217"
+              },
+              "recent_review": {
+                "S": "I was blown away by how easy it was to set up and the brightness of these lights is amazing."
+              }
+            }
+          },
+          "created_at": {
+            "S": "2025-11-05T19:09:16.862072Z"
+          }
+        },
+        {
+          "PK": {
+            "S": "PRODUCT#01K98BKSTJG7XQJWV8M4D5M5MX"
+          },
+          "name": {
+            "S": "Ryder's Advanced Dash Cam"
+          },
+          "brand": {
+            "S": "Blackvue"
+          },
+          "description": {
+            "S": "Capture every moment on the road with the Blackvue DR900S-2CH, a high-definition dash cam featuring 1080p resolution and a wide-angle lens."
+          },
+          "category": {
+            "S": "Automotive"
+          },
+          "subcategory": {
+            "S": "Dash Cams"
+          },
+          "price": {
+            "N": "299"
+          },
+          "tags": {
+            "L": [
+              {
+                "S": "dashcam"
+              },
+              {
+                "S": "blackvue"
+              },
+              {
+                "S": "dr900s-2ch"
+              }
+            ]
+          },
+          "specifications": {
+            "M": {
+              "resolution": {
+                "S": "1080p"
+              },
+              "battery_life": {
+                "S": "up to 30 days"
+              }
+            }
+          },
+          "availability": {
+            "S": "in_stock"
+          },
+          "reviews": {
+            "M": {
+              "average_rating": {
+                "N": "4.5"
+              },
+              "total_reviews": {
+                "N": "221"
+              },
+              "recent_review": {
+                "S": "I've been using the Blackvue DR900S-2CH for a few weeks now, and it's really helped me feel more secure on the road."
+              }
+            }
+          },
+          "created_at": {
+            "S": "2025-11-05T19:09:29.614806Z"
+          }
+        }
+      ],
+      "DataAccess": {
+        "MySql": {}
+      },
+      "SampleDataFormats": {},
+      "BillingMode": "PAY_PER_REQUEST"
+    },
+    {
+      "TableName": "GenAIConversations",
+      "KeyAttributes": {
+        "PartitionKey": {
+          "AttributeName": "PK",
+          "AttributeType": "S"
+        },
+        "SortKey": {
+          "AttributeName": "SK",
+          "AttributeType": "S"
+        }
+      },
+      "NonKeyAttributes": [
+        {
+          "AttributeName": "conversation_id",
+          "AttributeType": "S"
+        },
+        {
+          "AttributeName": "message",
+          "AttributeType": "S"
+        },
+        {
+          "AttributeName": "sender",
+          "AttributeType": "S"
+        },
+        {
+          "AttributeName": "created_at",
+          "AttributeType": "N"
+        },
+        {
+          "AttributeName": "expires_at",
+          "AttributeType": "N"
+        }
+      ],
+      "GlobalSecondaryIndexes": [],
+      "TableData": [
+        {
+          "PK": {
+            "S": "persistence-test-user"
+          },
+          "SK": {
+            "S": "CHAT#persistence-test-user_01K9AEET1R6S4HGP61RNE4S316#MSG#01K9AEETBGJV6AK7MGS0PBXS1G"
+          },
+          "conversation_id": {
+            "S": "persistence-test-user_01K9AEET1R6S4HGP61RNE4S316"
+          },
+          "message": {
+            "S": "I'm looking for wireless headphones under $200"
+          },
+          "sender": {
+            "S": "User"
+          },
+          "created_at": {
+            "N": "1762361043"
+          },
+          "expires_at": {
+            "N": "1770137043"
+          }
+        },
+        {
+          "PK": {
+            "S": "persistence-test-user"
+          },
+          "SK": {
+            "S": "CHAT#persistence-test-user_01K9AEET1R6S4HGP61RNE4S316#MSG#01K9AEF446TPYYZZEACPJ4KJ3Y"
+          },
+          "conversation_id": {
+            "S": "persistence-test-user_01K9AEET1R6S4HGP61RNE4S316"
+          },
+          "message": {
+            "S": "I can help you with some general guidance for wireless headphones under $200! In that price range, you'll typically find excellent options with active noise cancellation, 20+ hour battery life, and high-quality audio drivers."
+          },
+          "sender": {
+            "S": "Bot"
+          },
+          "created_at": {
+            "N": "1762361053"
+          },
+          "expires_at": {
+            "N": "1770137053"
+          }
+        },
+        {
+          "PK": {
+            "S": "demo-user-erin"
+          },
+          "SK": {
+            "S": "CHAT#demo-user-erin_01K9CONV1234567890ABCDEF#MSG#01K9MSG1234567890ABCDEF01"
+          },
+          "conversation_id": {
+            "S": "demo-user-erin_01K9CONV1234567890ABCDEF"
+          },
+          "message": {
+            "S": "Hi! I'm looking for a new laptop for work. Something lightweight but powerful."
+          },
+          "sender": {
+            "S": "User"
+          },
+          "created_at": {
+            "N": "1762360000"
+          },
+          "expires_at": {
+            "N": "1770136000"
+          }
+        },
+        {
+          "PK": {
+            "S": "demo-user-erin"
+          },
+          "SK": {
+            "S": "CHAT#demo-user-erin_01K9CONV1234567890ABCDEF#MSG#01K9MSG1234567890ABCDEF02"
+          },
+          "conversation_id": {
+            "S": "demo-user-erin_01K9CONV1234567890ABCDEF"
+          },
+          "message": {
+            "S": "Based on your previous purchases and preferences, I'd recommend looking at ultrabooks in the 13-15 inch range. What's your budget range and what type of work will you primarily use it for?"
+          },
+          "sender": {
+            "S": "Bot"
+          },
+          "created_at": {
+            "N": "1762360010"
+          },
+          "expires_at": {
+            "N": "1770136010"
+          }
+        }
+      ],
+      "DataAccess": {
+        "MySql": {}
+      },
+      "SampleDataFormats": {},
+      "BillingMode": "PAY_PER_REQUEST"
+    },
+    {
+      "TableName": "GenAIUserProfiles",
+      "KeyAttributes": {
+        "PartitionKey": {
+          "AttributeName": "PK",
+          "AttributeType": "S"
+        },
+        "SortKey": {
+          "AttributeName": "SK",
+          "AttributeType": "S"
+        }
+      },
+      "NonKeyAttributes": [
+        {
+          "AttributeName": "order_id",
+          "AttributeType": "S"
+        },
+        {
+          "AttributeName": "order_date",
+          "AttributeType": "S"
+        },
+        {
+          "AttributeName": "status",
+          "AttributeType": "S"
+        },
+        {
+          "AttributeName": "total",
+          "AttributeType": "N"
+        },
+        {
+          "AttributeName": "items",
+          "AttributeType": "L"
+        },
+        {
+          "AttributeName": "shipping_address",
+          "AttributeType": "S"
+        },
+        {
+          "AttributeName": "tracking_number",
+          "AttributeType": "S"
+        },
+        {
+          "AttributeName": "estimated_delivery",
+          "AttributeType": "S"
+        },
+        {
+          "AttributeName": "name",
+          "AttributeType": "S"
+        },
+        {
+          "AttributeName": "email",
+          "AttributeType": "S"
+        },
+        {
+          "AttributeName": "address",
+          "AttributeType": "S"
+        },
+        {
+          "AttributeName": "phone",
+          "AttributeType": "S"
+        },
+        {
+          "AttributeName": "address_updated",
+          "AttributeType": "S"
+        }
+      ],
+      "GlobalSecondaryIndexes": [],
+      "TableData": [
+        {
+          "PK": {
+            "S": "demo-user-12345"
+          },
+          "SK": {
+            "S": "ORDER#01JYZ9X87XV18RFKXZQ6XD43RQ"
+          },
+          "order_id": {
+            "S": "ORDER#01JYZ9X87XV18RFKXZQ6XD43RQ"
+          },
+          "order_date": {
+            "S": "2024-06-25T14:30:00"
+          },
+          "status": {
+            "S": "processing"
+          },
+          "total": {
+            "N": "89.99"
+          },
+          "items": {
+            "L": [
+              {
+                "M": {
+                  "product_id": {
+                    "S": "01K98BKSTJ681RQFE8X0Y37WAG"
+                  },
+                  "name": {
+                    "S": "Samsung 4K Smart TV"
+                  },
+                  "brand": {
+                    "S": "Samsung"
+                  },
+                  "category": {
+                    "S": "Electronics"
+                  },
+                  "subcategory": {
+                    "S": "Televisions"
+                  },
+                  "price": {
+                    "N": "699.99"
+                  }
+                }
+              }
+            ]
+          },
+          "shipping_address": {
+            "S": "123 Old Street, Anytown, ST 12345"
+          },
+          "tracking_number": {
+            "S": "TRK123456789"
+          },
+          "estimated_delivery": {
+            "S": "2024-07-02"
+          }
+        },
+        {
+          "PK": {
+            "S": "demo-user-erin"
+          },
+          "SK": {
+            "S": "ORDER#01JYZ9X8B8QKNPBNC9AJ0WF0Y0"
+          },
+          "order_id": {
+            "S": "ORDER#01JYZ9X8B8QKNPBNC9AJ0WF0Y0"
+          },
+          "order_date": {
+            "S": "2024-06-20T09:15:00"
+          },
+          "status": {
+            "S": "shipped"
+          },
+          "total": {
+            "N": "124.97"
+          },
+          "items": {
+            "L": [
+              {
+                "M": {
+                  "product_id": {
+                    "S": "01K98BKSTJ24945EYPA2RNJ6NP"
+                  },
+                  "name": {
+                    "S": "Nourishing Argan Oil Hair Mask"
+                  },
+                  "brand": {
+                    "S": "Organic Glow Botanicals"
+                  },
+                  "category": {
+                    "S": "Health & Beauty"
+                  },
+                  "subcategory": {
+                    "S": "Hair Care"
+                  },
+                  "price": {
+                    "N": "24.99"
+                  }
+                }
+              },
+              {
+                "M": {
+                  "product_id": {
+                    "S": "01K98BKSTJN7N37FEESC5MXJ3J"
+                  },
+                  "name": {
+                    "S": "Women's Classic Fit Crew-Neck T-Shirt"
+                  },
+                  "brand": {
+                    "S": "Cotton & Co."
+                  },
+                  "category": {
+                    "S": "Fashion"
+                  },
+                  "subcategory": {
+                    "S": "Women's Tops"
+                  },
+                  "price": {
+                    "N": "49.99"
+                  }
+                }
+              }
+            ]
+          },
+          "shipping_address": {
+            "S": "456 New Avenue, Somewhere, ST 67890"
+          },
+          "tracking_number": {
+            "S": "TRK987654321"
+          },
+          "estimated_delivery": {
+            "S": "2024-06-28"
+          }
+        },
+        {
+          "PK": {
+            "S": "demo-user-12345"
+          },
+          "SK": {
+            "S": "PROFILE"
+          },
+          "name": {
+            "S": "Erin T"
+          },
+          "email": {
+            "S": "erin.t@email.com"
+          },
+          "address": {
+            "S": "123 Old Street, Anytown, ST 12345"
+          },
+          "phone": {
+            "S": "+1-555-0123"
+          },
+          "address_updated": {
+            "S": "2023-01-15T10:30:00"
+          }
+        },
+        {
+          "PK": {
+            "S": "demo-user-67890"
+          },
+          "SK": {
+            "S": "PROFILE"
+          },
+          "name": {
+            "S": "Azam B"
+          },
+          "email": {
+            "S": "azam.b@email.com"
+          },
+          "address": {
+            "S": "456 Tech Avenue, Silicon Valley, CA 94105"
+          },
+          "phone": {
+            "S": "+1-555-0456"
+          },
+          "address_updated": {
+            "S": "2024-05-20T14:15:00"
+          }
+        }
+      ],
+      "DataAccess": {
+        "MySql": {}
+      },
+      "SampleDataFormats": {},
+      "BillingMode": "PAY_PER_REQUEST"
+    }
+  ]
+}

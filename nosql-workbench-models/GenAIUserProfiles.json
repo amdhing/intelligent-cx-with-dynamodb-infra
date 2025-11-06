@@ -1,0 +1,387 @@
+{
+  "ModelName": "GenAIUserProfiles",
+  "ModelMetadata": {
+    "Author": "Intelligent CX System",
+    "DateCreated": "Nov 05, 2025, 08:00 PM",
+    "DateLastModified": "Nov 05, 2025, 08:00 PM",
+    "Description": "User order history for intelligent customer experience system",
+    "AWSService": "Amazon DynamoDB",
+    "Version": "3.0"
+  },
+  "DataModel": [
+    {
+      "TableName": "GenAIUserProfiles",
+      "KeyAttributes": {
+        "PartitionKey": {
+          "AttributeName": "PK",
+          "AttributeType": "S"
+        },
+        "SortKey": {
+          "AttributeName": "SK",
+          "AttributeType": "S"
+        }
+      },
+      "NonKeyAttributes": [
+        {
+          "AttributeName": "order_id",
+          "AttributeType": "S"
+        },
+        {
+          "AttributeName": "order_date",
+          "AttributeType": "S"
+        },
+        {
+          "AttributeName": "status",
+          "AttributeType": "S"
+        },
+        {
+          "AttributeName": "total",
+          "AttributeType": "N"
+        },
+        {
+          "AttributeName": "items",
+          "AttributeType": "L"
+        },
+        {
+          "AttributeName": "shipping_address",
+          "AttributeType": "S"
+        },
+        {
+          "AttributeName": "tracking_number",
+          "AttributeType": "S"
+        },
+        {
+          "AttributeName": "estimated_delivery",
+          "AttributeType": "S"
+        },
+        {
+          "AttributeName": "name",
+          "AttributeType": "S"
+        },
+        {
+          "AttributeName": "email",
+          "AttributeType": "S"
+        },
+        {
+          "AttributeName": "address",
+          "AttributeType": "S"
+        },
+        {
+          "AttributeName": "phone",
+          "AttributeType": "S"
+        },
+        {
+          "AttributeName": "address_updated",
+          "AttributeType": "S"
+        }
+      ],
+      "GlobalSecondaryIndexes": [],
+      "TableData": [
+        {
+          "PK": {
+            "S": "demo-user-12345"
+          },
+          "SK": {
+            "S": "ORDER#01JYZ9X87XV18RFKXZQ6XD43RQ"
+          },
+          "order_id": {
+            "S": "ORDER#01JYZ9X87XV18RFKXZQ6XD43RQ"
+          },
+          "order_date": {
+            "S": "2024-06-25T14:30:00"
+          },
+          "status": {
+            "S": "processing"
+          },
+          "total": {
+            "N": "89.99"
+          },
+          "items": {
+            "L": [
+              {
+                "M": {
+                  "product_id": {
+                    "S": "01K98BKSTJ681RQFE8X0Y37WAG"
+                  },
+                  "name": {
+                    "S": "Samsung 4K Smart TV"
+                  },
+                  "brand": {
+                    "S": "Samsung"
+                  },
+                  "category": {
+                    "S": "Electronics"
+                  },
+                  "subcategory": {
+                    "S": "Televisions"
+                  },
+                  "price": {
+                    "N": "699.99"
+                  }
+                }
+              },
+              {
+                "M": {
+                  "product_id": {
+                    "S": "01K98BKSTJNCK0CV99V1V7AP60"
+                  },
+                  "name": {
+                    "S": "Avery 5160 White Poly Cover Sheets, 200/PK"
+                  },
+                  "brand": {
+                    "S": "Avery"
+                  },
+                  "category": {
+                    "S": "Office Products"
+                  },
+                  "subcategory": {
+                    "S": "Printing Supplies"
+                  },
+                  "price": {
+                    "N": "14.99"
+                  }
+                }
+              }
+            ]
+          },
+          "shipping_address": {
+            "S": "123 Old Street, Anytown, ST 12345"
+          },
+          "tracking_number": {
+            "S": "TRK123456789"
+          },
+          "estimated_delivery": {
+            "S": "2024-07-02"
+          }
+        },
+        {
+          "PK": {
+            "S": "demo-user-12345"
+          },
+          "SK": {
+            "S": "ORDER#01JYZ9X8B8QKNPBNC9AJ0WF0Y0"
+          },
+          "order_id": {
+            "S": "ORDER#01JYZ9X8B8QKNPBNC9AJ0WF0Y0"
+          },
+          "order_date": {
+            "S": "2024-06-20T09:15:00"
+          },
+          "status": {
+            "S": "shipped"
+          },
+          "total": {
+            "N": "156.5"
+          },
+          "items": {
+            "L": [
+              {
+                "M": {
+                  "product_id": {
+                    "S": "01K98BKSTJ24945EYPA2RNJ6NP"
+                  },
+                  "name": {
+                    "S": "Nourishing Argan Oil Hair Mask"
+                  },
+                  "brand": {
+                    "S": "Organic Glow Botanicals"
+                  },
+                  "category": {
+                    "S": "Health & Beauty"
+                  },
+                  "subcategory": {
+                    "S": "Hair Care"
+                  },
+                  "price": {
+                    "N": "24.99"
+                  }
+                }
+              },
+              {
+                "M": {
+                  "product_id": {
+                    "S": "01K98BKSTJE38C4404VGN59P0V"
+                  },
+                  "name": {
+                    "S": "Stapler Pro 5000"
+                  },
+                  "brand": {
+                    "S": "OfficeMax"
+                  },
+                  "category": {
+                    "S": "Office Products"
+                  },
+                  "subcategory": {
+                    "S": "Staplers & Binding Systems"
+                  },
+                  "price": {
+                    "N": "49.99"
+                  }
+                }
+              },
+              {
+                "M": {
+                  "product_id": {
+                    "S": "01K98BKSTJN7N37FEESC5MXJ3J"
+                  },
+                  "name": {
+                    "S": "Women's Classic Fit Crew-Neck T-Shirt"
+                  },
+                  "brand": {
+                    "S": "Cotton & Co."
+                  },
+                  "category": {
+                    "S": "Fashion"
+                  },
+                  "subcategory": {
+                    "S": "Women's Tops"
+                  },
+                  "price": {
+                    "N": "49.99"
+                  }
+                }
+              }
+            ]
+          },
+          "shipping_address": {
+            "S": "123 Old Street, Anytown, ST 12345"
+          },
+          "tracking_number": {
+            "S": "TRK987654321"
+          },
+          "estimated_delivery": {
+            "S": "2024-06-28"
+          }
+        },
+        {
+          "PK": {
+            "S": "demo-user-erin"
+          },
+          "SK": {
+            "S": "ORDER#01JYZ9X8B8QKNPBNC9AJ0WF0Y0"
+          },
+          "order_id": {
+            "S": "ORDER#01JYZ9X8B8QKNPBNC9AJ0WF0Y0"
+          },
+          "order_date": {
+            "S": "2024-06-20T09:15:00"
+          },
+          "status": {
+            "S": "shipped"
+          },
+          "total": {
+            "N": "124.97"
+          },
+          "items": {
+            "L": [
+              {
+                "M": {
+                  "product_id": {
+                    "S": "01K98BKSTJ24945EYPA2RNJ6NP"
+                  },
+                  "name": {
+                    "S": "Nourishing Argan Oil Hair Mask"
+                  },
+                  "brand": {
+                    "S": "Organic Glow Botanicals"
+                  },
+                  "category": {
+                    "S": "Health & Beauty"
+                  },
+                  "subcategory": {
+                    "S": "Hair Care"
+                  },
+                  "price": {
+                    "N": "24.99"
+                  }
+                }
+              },
+              {
+                "M": {
+                  "product_id": {
+                    "S": "01K98BKSTJN7N37FEESC5MXJ3J"
+                  },
+                  "name": {
+                    "S": "Women's Classic Fit Crew-Neck T-Shirt"
+                  },
+                  "brand": {
+                    "S": "Cotton & Co."
+                  },
+                  "category": {
+                    "S": "Fashion"
+                  },
+                  "subcategory": {
+                    "S": "Women's Tops"
+                  },
+                  "price": {
+                    "N": "49.99"
+                  }
+                }
+              }
+            ]
+          },
+          "shipping_address": {
+            "S": "456 New Avenue, Somewhere, ST 67890"
+          },
+          "tracking_number": {
+            "S": "TRK987654321"
+          },
+          "estimated_delivery": {
+            "S": "2024-06-28"
+          }
+        },
+        {
+          "PK": {
+            "S": "demo-user-12345"
+          },
+          "SK": {
+            "S": "PROFILE"
+          },
+          "name": {
+            "S": "Erin T"
+          },
+          "email": {
+            "S": "erin.t@email.com"
+          },
+          "address": {
+            "S": "123 Old Street, Anytown, ST 12345"
+          },
+          "phone": {
+            "S": "+1-555-0123"
+          },
+          "address_updated": {
+            "S": "2023-01-15T10:30:00"
+          }
+        },
+        {
+          "PK": {
+            "S": "demo-user-67890"
+          },
+          "SK": {
+            "S": "PROFILE"
+          },
+          "name": {
+            "S": "Azam B"
+          },
+          "email": {
+            "S": "azam.b@email.com"
+          },
+          "address": {
+            "S": "456 Tech Avenue, Silicon Valley, CA 94105"
+          },
+          "phone": {
+            "S": "+1-555-0456"
+          },
+          "address_updated": {
+            "S": "2024-05-20T14:15:00"
+          }
+        }
+      ],
+      "DataAccess": {
+        "MySql": {}
+      },
+      "SampleDataFormats": {},
+      "BillingMode": "PAY_PER_REQUEST"
+    }
+  ]
+}

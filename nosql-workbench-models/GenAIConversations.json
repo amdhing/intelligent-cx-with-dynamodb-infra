@@ -1,0 +1,171 @@
+{
+  "ModelName": "GenAIConversations",
+  "ModelMetadata": {
+    "Author": "Intelligent CX System",
+    "DateCreated": "Nov 05, 2025, 08:00 PM",
+    "DateLastModified": "Nov 05, 2025, 08:00 PM",
+    "Description": "Conversation history for intelligent customer experience chatbot interactions",
+    "AWSService": "Amazon DynamoDB",
+    "Version": "3.0"
+  },
+  "DataModel": [
+    {
+      "TableName": "GenAIConversations",
+      "KeyAttributes": {
+        "PartitionKey": {
+          "AttributeName": "PK",
+          "AttributeType": "S"
+        },
+        "SortKey": {
+          "AttributeName": "SK",
+          "AttributeType": "S"
+        }
+      },
+      "NonKeyAttributes": [
+        {
+          "AttributeName": "conversation_id",
+          "AttributeType": "S"
+        },
+        {
+          "AttributeName": "message",
+          "AttributeType": "S"
+        },
+        {
+          "AttributeName": "sender",
+          "AttributeType": "S"
+        },
+        {
+          "AttributeName": "created_at",
+          "AttributeType": "N"
+        },
+        {
+          "AttributeName": "expires_at",
+          "AttributeType": "N"
+        }
+      ],
+      "GlobalSecondaryIndexes": [],
+      "TableData": [
+        {
+          "PK": {
+            "S": "persistence-test-user"
+          },
+          "SK": {
+            "S": "CHAT#persistence-test-user_01K9AEET1R6S4HGP61RNE4S316#MSG#01K9AEETBGJV6AK7MGS0PBXS1G"
+          },
+          "conversation_id": {
+            "S": "persistence-test-user_01K9AEET1R6S4HGP61RNE4S316"
+          },
+          "message": {
+            "S": "I'm looking for wireless headphones under $200"
+          },
+          "sender": {
+            "S": "User"
+          },
+          "created_at": {
+            "N": "1762361043"
+          },
+          "expires_at": {
+            "N": "1770137043"
+          }
+        },
+        {
+          "PK": {
+            "S": "persistence-test-user"
+          },
+          "SK": {
+            "S": "CHAT#persistence-test-user_01K9AEET1R6S4HGP61RNE4S316#MSG#01K9AEF446TPYYZZEACPJ4KJ3Y"
+          },
+          "conversation_id": {
+            "S": "persistence-test-user_01K9AEET1R6S4HGP61RNE4S316"
+          },
+          "message": {
+            "S": "I apologize, but I'm currently experiencing a technical issue with our product search system. However, I can still help you with some general guidance for wireless headphones under $200!\n\nIn that price range, you'll typically find excellent options with features like:\n- Active noise cancellation\n- 20+ hour battery life\n- Quick charging capabilities\n- High-quality audio drivers\n- Comfortable over-ear or on-ear designs\n\nSome popular categories to consider:\n- **Over-ear headphones** for maximum comfort and sound quality\n- **On-ear headphones** for a more portable option\n- **True wireless earbuds** if you prefer something ultra-compact\n\nWould you like me to check your profile to see if you have any specific preferences from previous purchases? Or if you can tell me more about what you'll primarily use them for (work calls, music, gaming, travel), I can provide more targeted recommendations once our search system is back online."
+          },
+          "sender": {
+            "S": "Bot"
+          },
+          "created_at": {
+            "N": "1762361053"
+          },
+          "expires_at": {
+            "N": "1770137053"
+          }
+        },
+        {
+          "PK": {
+            "S": "persistence-test-user"
+          },
+          "SK": {
+            "S": "CHAT#persistence-test-user_01K9AEF6CZ2F839VN7Y0SFWBM1#MSG#01K9AEF6MRVVKY8XMP4590PRBT"
+          },
+          "conversation_id": {
+            "S": "persistence-test-user_01K9AEF6CZ2F839VN7Y0SFWBM1"
+          },
+          "message": {
+            "S": "What did I just ask about?"
+          },
+          "sender": {
+            "S": "User"
+          },
+          "created_at": {
+            "N": "1762361055"
+          },
+          "expires_at": {
+            "N": "1770137055"
+          }
+        },
+        {
+          "PK": {
+            "S": "demo-user-erin"
+          },
+          "SK": {
+            "S": "CHAT#demo-user-erin_01K9CONV1234567890ABCDEF#MSG#01K9MSG1234567890ABCDEF01"
+          },
+          "conversation_id": {
+            "S": "demo-user-erin_01K9CONV1234567890ABCDEF"
+          },
+          "message": {
+            "S": "Hi! I'm looking for a new laptop for work. Something lightweight but powerful."
+          },
+          "sender": {
+            "S": "User"
+          },
+          "created_at": {
+            "N": "1762360000"
+          },
+          "expires_at": {
+            "N": "1770136000"
+          }
+        },
+        {
+          "PK": {
+            "S": "demo-user-erin"
+          },
+          "SK": {
+            "S": "CHAT#demo-user-erin_01K9CONV1234567890ABCDEF#MSG#01K9MSG1234567890ABCDEF02"
+          },
+          "conversation_id": {
+            "S": "demo-user-erin_01K9CONV1234567890ABCDEF"
+          },
+          "message": {
+            "S": "Based on your previous purchases and preferences, I'd recommend looking at ultrabooks in the 13-15 inch range. What's your budget range and what type of work will you primarily use it for?"
+          },
+          "sender": {
+            "S": "Bot"
+          },
+          "created_at": {
+            "N": "1762360010"
+          },
+          "expires_at": {
+            "N": "1770136010"
+          }
+        }
+      ],
+      "DataAccess": {
+        "MySql": {}
+      },
+      "SampleDataFormats": {},
+      "BillingMode": "PAY_PER_REQUEST"
+    }
+  ]
+}

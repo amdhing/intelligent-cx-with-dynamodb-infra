@@ -1,0 +1,277 @@
+{
+  "ModelName": "GenAIProductCatalog",
+  "ModelMetadata": {
+    "Author": "Intelligent CX System",
+    "DateCreated": "Nov 05, 2025, 08:00 PM",
+    "DateLastModified": "Nov 05, 2025, 08:00 PM",
+    "Description": "Product catalog for intelligent customer experience with vector search capabilities",
+    "AWSService": "Amazon DynamoDB",
+    "Version": "3.0"
+  },
+  "DataModel": [
+    {
+      "TableName": "GenAIProductCatalog",
+      "KeyAttributes": {
+        "PartitionKey": {
+          "AttributeName": "PK",
+          "AttributeType": "S"
+        }
+      },
+      "NonKeyAttributes": [
+        {
+          "AttributeName": "name",
+          "AttributeType": "S"
+        },
+        {
+          "AttributeName": "brand",
+          "AttributeType": "S"
+        },
+        {
+          "AttributeName": "description",
+          "AttributeType": "S"
+        },
+        {
+          "AttributeName": "category",
+          "AttributeType": "S"
+        },
+        {
+          "AttributeName": "subcategory",
+          "AttributeType": "S"
+        },
+        {
+          "AttributeName": "price",
+          "AttributeType": "N"
+        },
+        {
+          "AttributeName": "tags",
+          "AttributeType": "L"
+        },
+        {
+          "AttributeName": "specifications",
+          "AttributeType": "M"
+        },
+        {
+          "AttributeName": "availability",
+          "AttributeType": "S"
+        },
+        {
+          "AttributeName": "reviews",
+          "AttributeType": "M"
+        },
+        {
+          "AttributeName": "created_at",
+          "AttributeType": "S"
+        }
+      ],
+      "GlobalSecondaryIndexes": [],
+      "TableData": [
+        {
+          "PK": {
+            "S": "PRODUCT#01K98BKSTMFDHD739M2Z0AGQP8"
+          },
+          "name": {
+            "S": "Xiaomi Mi Box S"
+          },
+          "brand": {
+            "S": "Mi (Xiaomi)"
+          },
+          "description": {
+            "S": "Stream your favorite content in stunning 1080p resolution with this compact streaming media player from Xiaomi. With Google Assistant built-in, you can control it with just your voice and access a wide range of entertainment services."
+          },
+          "category": {
+            "S": "Electronics"
+          },
+          "subcategory": {
+            "S": "Streaming Devices"
+          },
+          "price": {
+            "N": "49.99"
+          },
+          "tags": {
+            "L": [
+              {
+                "S": "4K streaming"
+              },
+              {
+                "S": "Google Assistant"
+              },
+              {
+                "S": "compact design"
+              }
+            ]
+          },
+          "specifications": {
+            "M": {
+              "connectivity": {
+                "S": "Wi-Fi, Bluetooth"
+              },
+              "resolution": {
+                "S": "1080p"
+              }
+            }
+          },
+          "availability": {
+            "S": "in_stock"
+          },
+          "reviews": {
+            "M": {
+              "average_rating": {
+                "N": "4.5"
+              },
+              "total_reviews": {
+                "N": "210"
+              },
+              "recent_review": {
+                "S": "I've been using the Mi Box S for a week now and it's been a game-changer for my living room entertainment setup. The voice control with Google Assistant has made it so much easier to navigate through my favorite streaming services."
+              }
+            }
+          },
+          "created_at": {
+            "S": "2025-11-05T19:09:49.853947Z"
+          }
+        },
+        {
+          "PK": {
+            "S": "PRODUCT#01K98BKSTJ2YQYR91RKDWKV7YF"
+          },
+          "name": {
+            "S": "Solar Powered Garden Light"
+          },
+          "brand": {
+            "S": "BrightStar Lighting"
+          },
+          "description": {
+            "S": "Illuminate your garden with our energy-efficient solar-powered lights, perfect for pathways, patios, or lawns. Durable and weather-resistant design ensures long-lasting performance."
+          },
+          "category": {
+            "S": "Garden & Outdoor"
+          },
+          "subcategory": {
+            "S": "Outdoor Lighting"
+          },
+          "price": {
+            "N": "69.99"
+          },
+          "tags": {
+            "L": [
+              {
+                "S": "solar powered"
+              },
+              {
+                "S": "garden lighting"
+              },
+              {
+                "S": "outdoor illumination"
+              }
+            ]
+          },
+          "specifications": {
+            "M": {
+              "lumens": {
+                "N": "2000"
+              },
+              "color_temp": {
+                "S": "2700K-5000K"
+              },
+              "lumens_original": {
+                "S": "2000lm"
+              },
+              "lumens_unit": {
+                "S": "lm"
+              }
+            }
+          },
+          "availability": {
+            "S": "in_stock"
+          },
+          "reviews": {
+            "M": {
+              "average_rating": {
+                "N": "4.5"
+              },
+              "total_reviews": {
+                "N": "217"
+              },
+              "recent_review": {
+                "S": "I was blown away by how easy it was to set up and the brightness of these lights is amazing, especially for our long summer nights."
+              }
+            }
+          },
+          "created_at": {
+            "S": "2025-11-05T19:09:16.862072Z"
+          }
+        },
+        {
+          "PK": {
+            "S": "PRODUCT#01K98BKSTJG7XQJWV8M4D5M5MX"
+          },
+          "name": {
+            "S": "Ryder's Advanced Dash Cam"
+          },
+          "brand": {
+            "S": "Blackvue"
+          },
+          "description": {
+            "S": "Capture every moment on the road with the Blackvue DR900S-2CH, a high-definition dash cam featuring 1080p resolution and a wide-angle lens. This device also includes GPS, Wi-Fi connectivity, and parking mode for enhanced protection."
+          },
+          "category": {
+            "S": "Automotive"
+          },
+          "subcategory": {
+            "S": "Dash Cams"
+          },
+          "price": {
+            "N": "299"
+          },
+          "tags": {
+            "L": [
+              {
+                "S": "dashcam"
+              },
+              {
+                "S": "blackvue"
+              },
+              {
+                "S": "dr900s-2ch"
+              }
+            ]
+          },
+          "specifications": {
+            "M": {
+              "resolution": {
+                "S": "1080p"
+              },
+              "battery_life": {
+                "S": "up to 30 days"
+              }
+            }
+          },
+          "availability": {
+            "S": "in_stock"
+          },
+          "reviews": {
+            "M": {
+              "average_rating": {
+                "N": "4.5"
+              },
+              "total_reviews": {
+                "N": "221"
+              },
+              "recent_review": {
+                "S": "I've been using the Blackvue DR900S-2CH for a few weeks now, and it's really helped me feel more secure on the road. The wide-angle lens has caught some great shots of my surroundings, and I appreciate the GPS tracking feature."
+              }
+            }
+          },
+          "created_at": {
+            "S": "2025-11-05T19:09:29.614806Z"
+          }
+        }
+      ],
+      "DataAccess": {
+        "MySql": {}
+      },
+      "SampleDataFormats": {},
+      "BillingMode": "PAY_PER_REQUEST"
+    }
+  ]
+}
